@@ -1,0 +1,6 @@
+{
+  "name": "AlphaBooth",
+  "description": "Aplikasi photobooth kamera Sony A7 via USB PTP atau WiFi dengan Live View real-time, komposer strip/4R, dan cetak foto otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AlphaBooth</string>
+    <string name="nav_booth">Booth</string>
+    <string name="nav_templates">Template</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="nav_settings">Koneksi</string>
+    <string name="cd_shutter_button">Mulai sesi pemotretan</string>
+    <string name="cd_live_view">Tampilan langsung kamera Sony A7</string>
+    <string name="cd_template_preview">Pratinjau tata letak cetak foto</string>
+    <string name="cd_toggle_grid">Tampilkan garis bantu komposisi</string>
+    <string name="cd_toggle_mirror">Balik tampilan cermin</string>
+    <string name="cd_toggle_autoprint">Aktifkan cetak otomatis</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_print_now">Cetak foto sekarang</string>
+    <string name="cd_share">Bagikan hasil foto</string>
+    <string name="cd_save_gallery">Simpan ke galeri perangkat</string>
+    <string name="cd_delete">Hapus sesi</string>
+    <string name="cd_refresh_usb">Pindai ulang perangkat USB</string>
+    <string name="cd_fullscreen_preview">Lihat foto layar penuh</string>
+</resources>

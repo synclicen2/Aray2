@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sony Corporation USB Vendor ID (0x054C = 1356) covers A7 / A7 II / A7 III / A7 IV / A7R / A7S / A7C -->
+    <usb-device vendor-id="1356" />
+    <!-- Generic PTP / Still Image Class (class 6, subclass 1) -->
+    <usb-device class="6" subclass="1" />
+</resources>
